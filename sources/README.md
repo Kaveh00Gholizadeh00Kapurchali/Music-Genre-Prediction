@@ -1,0 +1,10 @@
+# مقاله‌های استفاده‌شده
+
+| مقاله | کاربرد | نسخهٔ اصلی | مجوز درج‌شده در مقاله |
+| --- | --- | --- | --- |
+| [Content-based music clustering: evaluating features and comparative analysis](https://doi.org/10.1186/s13636-026-00468-z) | مقالهٔ اصلی؛ داده‌های FMA، روش، شکل‌های ۱ تا ۵، جدول‌های ۱ و ۲، نتیجه‌ها و محدودیت‌ها | [PDF](<Content-based music clustering evaluatings features and comparative analysis (main source)/s13636-026-00468-z.pdf>) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
+| [Beyond the Trends: Evolution and Future Directions in Music Recommender Systems Research](https://doi.org/10.1109/ACCESS.2024.3386684) | مرور پیشنهاد موسیقی، فیلتر مشارکتی، شروع سرد و بافت شنیدن | [PDF](<Beyond the Trends Evolution and Future Directions in Music Recommender/Beyond_the_Trends_Evolution_and_Future_Directions_in_Music_Recommender_Systems_Research.pdf>) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
+| [Enhanced Music Recommendation Systems: A Comparative Study of Content-Based Filtering and K-Means Clustering Approaches](https://doi.org/10.18280/ria.380138) | مثال مستقل Spotify و جدول ۴ برای آهنگ Burn It Down | [PDF](<Enhanced Music Recommendation Systems A Comparative Study of Content-Based Filtering and K-Means Clustering Approaches/ria_38.01_38.pdf>) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [New Evaluation Method for Fuzzy Cluster Validity Indices](https://doi.org/10.1109/ACCESS.2025.3535417) | عضویت و اعتبارسنجی فازی؛ آزمایشی مستقل از مجموعهٔ موسیقی | [PDF](<New Evaluation Method for Fuzzy Cluster/New_Evaluation_Method_for_Fuzzy_Cluster_Validity_Indices.pdf>) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+PDF مقاله‌ها در این پوشه همان نسخه‌های ارسالی‌اند. برای یافتن بخش، شکل یا جدول مربوط به هر اسلاید از [نقشهٔ ارجاع](slide-source-map.md) استفاده کنید. حروف فارسی در نام جدول‌ها و شکل‌های بازنمایی‌شده شماره‌گذاری خود ارائه‌اند. مجوزهای بالا به مقاله‌ها مربوط‌اند؛ پیش از انتشار عمومی اسلایدها، شرایط بازنشر شکل‌ها و جدول‌های بازنمایی‌شده را هم بررسی کنید.
