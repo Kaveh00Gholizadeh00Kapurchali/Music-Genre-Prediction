@@ -5,15 +5,6 @@
 
 این پروژهٔ درسی یک پرسش را بررسی می‌کند: اگر قطعه‌های موسیقی را بر اساس ویژگی‌های خود صدا گروه‌بندی کنیم، گروه‌های به‌دست‌آمده چقدر با ژانرهای رایج هم‌خوانی دارند؟ مبنای ارائه مقالهٔ **Content-based music clustering: evaluating features and comparative analysis** است.
 
-## فایل‌های ارائه
-
-| نسخه | اسلایدها | متن گفتاری |
-| --- | --- | --- |
-| ۲۰ دقیقه‌ای | [PDF](20-min/slides.pdf) · [PowerPoint](20-min/slides.pptx) | [PDF](20-min/speaker-script-revised.pdf)   |
-| ۴۰ دقیقه‌ای | [PDF](40-min/slides.pdf) · [PowerPoint](40-min/slides.pptx) | [PDF](40-min/speaker-script.pdf) |
-| نسخهٔ پایه | [PDF](base/slides.pdf) · [PowerPoint](base/slides.pptx) | [PDF](base/speaker-script.pdf) |
-
-متن گفتاری ۲۰ دقیقه‌ای برای هر اسلاید یک متن آمادهٔ ارائه و توضیحات تکمیلی جداگانه دارد. راهنماهای مطالعه در پوشهٔ [study](study) و مقاله‌ها و نقشهٔ ارجاع در پوشهٔ [sources](sources) قرار دارند.
 
 ## روش پژوهش
 
