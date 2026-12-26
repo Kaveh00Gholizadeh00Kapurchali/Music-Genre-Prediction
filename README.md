@@ -9,7 +9,7 @@
 
 | نسخه | اسلایدها | متن گفتاری |
 | --- | --- | --- |
-| ۲۰ دقیقه‌ای | [PDF](20-min/slides.pdf) · [PowerPoint](20-min/slides.pptx) | [PDF بازبینی‌شده](20-min/speaker-script-revised.pdf) · [متن قابل‌ویرایش](20-min/speaker-script.md) |
+| ۲۰ دقیقه‌ای | [PDF](20-min/slides.pdf) · [PowerPoint](20-min/slides.pptx) | [PDF](20-min/speaker-script-revised.pdf)   |
 | ۴۰ دقیقه‌ای | [PDF](40-min/slides.pdf) · [PowerPoint](40-min/slides.pptx) | [PDF](40-min/speaker-script.pdf) |
 | نسخهٔ پایه | [PDF](base/slides.pdf) · [PowerPoint](base/slides.pptx) | [PDF](base/speaker-script.pdf) |
 
